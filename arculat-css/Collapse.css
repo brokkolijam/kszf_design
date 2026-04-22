@@ -1,0 +1,5090 @@
+/* Collapse */
+
+position: relative;
+width: 1021px;
+height: 1150px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+
+/* head */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+
+
+/* bg */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+background: #13294B;
+
+
+/* logo-bg */
+
+position: absolute;
+width: 154px;
+height: 66px;
+left: 819px;
+top: 0px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 30px 30px;
+
+
+/* logo */
+
+position: absolute;
+width: 80.8px;
+height: 24px;
+left: 855px;
+top: 17px;
+
+background: url(download.png);
+
+
+/* Collapse */
+
+position: absolute;
+width: 78px;
+height: 23px;
+left: 48px;
+top: 49px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+color: #FFFFFF;
+
+
+
+/* v.0.1 */
+
+position: absolute;
+width: 37px;
+height: 19px;
+left: 48px;
+top: 85px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: rgba(255, 255, 255, 0.2);
+
+
+
+/* Submenu */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 32px 24px 48px;
+
+position: absolute;
+width: 270px;
+height: 967px;
+left: 34px;
+top: 162px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 0px 1px 1px 0px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px;
+
+
+/* CollapseElement */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 222px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 222px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 222px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 178px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 222px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 3 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 6 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 8 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 9 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 10 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 11 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 8;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 206px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 162px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 206px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 9;
+align-self: stretch;
+flex-grow: 0;
+margin: -1px 0px;
+
+
+/* Separate-line */
+
+width: 222px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 222px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 222px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 178px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 222px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Component 5 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 222px;
+height: 40px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 10;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Separate-line */
+
+width: 222px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 222px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 222px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 178px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 222px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* CollapseElement */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 538px;
+height: 602px;
+left: 393px;
+top: 166px;
+
+border: 1px dashed #9747FF;
+border-radius: 5px;
+
+
+/* State=Hover, Collapse=Yes, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 75px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Hover, Collapse=Yes, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 351px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Hover, Collapse=No, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 76px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Hover, Collapse=No, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 352px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Active, Collapse=Yes, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 130px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Active, Collapse=Yes, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 406px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Selected, Collapse=Yes, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 185px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Selected, Collapse=Yes, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 461px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Active, Collapse=No, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 131px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Active, Collapse=No, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 407px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Selected, Collapse=No, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 185px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Selected, Collapse=No, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 461px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Default, Collapse=Yes, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 20px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Default, Collapse=Yes, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 20px;
+top: 296px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 192px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Default, Collapse=No, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 21px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Frame 63 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 62 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* State=Default, Collapse=No, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 40px;
+left: 282px;
+top: 297px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Frame 63 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 62 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 8px;
+gap: 12px;
+
+width: 236px;
+height: 30px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Menu 1 */
+
+width: 220px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* CollapseElement */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 57px;
+left: 398px;
+top: 841px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 47px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 12px;
+gap: 12px;
+
+width: 236px;
+height: 47px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 96 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 184px;
+height: 39px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Keler KSZF */
+
+width: 86px;
+height: 17px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+/* identical to box height, or 17px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Általános üzletszabályzat */
+
+width: 184px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* CollapseElement */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 57px;
+left: 398px;
+top: 892px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 47px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 12px;
+gap: 12px;
+
+width: 236px;
+height: 47px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 96 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 184px;
+height: 39px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Keler KSZF */
+
+width: 86px;
+height: 17px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+/* identical to box height, or 17px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Általános üzletszabályzat */
+
+width: 184px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* CollapseElement */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+position: absolute;
+width: 236px;
+height: 57px;
+left: 399px;
+top: 942px;
+
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 236px;
+height: 47px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 4px 12px;
+gap: 12px;
+
+width: 236px;
+height: 47px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 8px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 96 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 184px;
+height: 39px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Keler Csoport */
+
+width: 86px;
+height: 17px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 140%;
+/* identical to box height, or 17px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Általános üzletszabályzat */
+
+width: 184px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* chevron-down 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Separate-line */
+
+width: 236px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;

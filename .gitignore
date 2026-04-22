@@ -1,0 +1,28 @@
+# Sensitive communications – not for public repo
+Crisis_Comms_Protocol.md
+Crisis_Contact_Card.md
+Crisis_Dark_Period_Templates.md
+
+# Personal style files
+Fanni_personal_style.md
+Fanni_thinkingflow.md
+
+# Regulatory references (internal)
+Regulatory_references.md
+
+# Visual asset tracker (internal)
+Visual_Asset_Tár.md
+
+# Task tracking (internal)
+task.md
+
+# OS system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Obsidian workspace
+.obsidian/
+
+# Editor directories
+.vscode/

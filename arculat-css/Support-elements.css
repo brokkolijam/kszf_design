@@ -1,0 +1,111 @@
+/* Support elements */
+
+position: relative;
+width: 1021px;
+height: 477px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+
+/* head */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+
+
+/* bg */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+background: #13294B;
+
+
+/* logo-bg */
+
+position: absolute;
+width: 154px;
+height: 66px;
+left: 819px;
+top: 0px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 30px 30px;
+
+
+/* logo */
+
+position: absolute;
+width: 80.8px;
+height: 24px;
+left: 855px;
+top: 17px;
+
+background: url(download.png);
+
+
+/* Separate line */
+
+position: absolute;
+width: 124px;
+height: 23px;
+left: 48px;
+top: 49px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+color: #FFFFFF;
+
+
+
+/* v.0.1 */
+
+position: absolute;
+width: 37px;
+height: 19px;
+left: 48px;
+top: 85px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: rgba(255, 255, 255, 0.2);
+
+
+
+/* Separate-line */
+
+position: absolute;
+width: 395px;
+height: 1px;
+left: 48px;
+top: 168px;
+
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;

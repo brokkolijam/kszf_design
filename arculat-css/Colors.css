@@ -1,0 +1,1134 @@
+/* Colors */
+
+position: relative;
+width: 1021px;
+height: 977px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+
+/* Frame 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 47px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 60px;
+top: 245px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 10px;
+
+
+/* #298fc2 */
+
+width: 48px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 12 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 60px;
+top: 681px;
+
+/* PDF */
+background: #C22929;
+border-radius: 10px;
+
+
+/* #298fc2 */
+
+width: 48px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 47px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 60px;
+top: 309px;
+
+/* Primary 50 */
+background: #3FA8DC;
+border-radius: 10px;
+
+
+/* #3FA8DC */
+
+width: 55px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 8 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 47px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 60px;
+top: 373px;
+
+/* Primary 25 */
+background: #68BEE9;
+border-radius: 10px;
+
+
+/* #68BEE9 */
+
+width: 53px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 47px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 212px;
+top: 245px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 10px;
+
+
+/* #4ec3e0 */
+
+width: 52px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 47px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 212px;
+top: 309px;
+
+/* Secondary-50 */
+background: #6AD3ED;
+border-radius: 10px;
+
+
+/* #4ec3e0 */
+
+width: 52px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 19 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 47px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 212px;
+top: 373px;
+
+/* Secondary-25 */
+background: #88DFF4;
+border-radius: 10px;
+
+
+/* #4ec3e0 */
+
+width: 52px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 3 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 364px;
+top: 245px;
+
+/* Tertiary */
+background: #13294B;
+border-radius: 10px;
+
+
+/* 13294B */
+
+width: 44px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 4 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 515px;
+top: 527px;
+
+/* Additional 10 */
+background: #EFF7FD;
+border-radius: 10px;
+
+
+/* #EFF7FD */
+
+width: 52px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 10 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 666px;
+top: 527px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 10px;
+
+
+/* #FFFFFF 100% */
+
+width: 84px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 13 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 666px;
+top: 598px;
+
+/* White-50 */
+background: rgba(255, 255, 255, 0.5);
+border-radius: 10px;
+
+
+/* #FFFFFF 50% */
+
+width: 78px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 17 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 833px;
+top: 598px;
+
+/* White-80 */
+background: rgba(255, 255, 255, 0.8);
+border-radius: 10px;
+
+
+/* #FFFFFF 80% */
+
+width: 78px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 20 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 833px;
+top: 664px;
+
+/* White-70 */
+background: rgba(255, 255, 255, 0.7);
+border-radius: 10px;
+
+
+/* #FFFFFF 70% */
+
+width: 78px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 14 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 666px;
+top: 681px;
+
+/* White-30 */
+background: rgba(255, 255, 255, 0.3);
+border-radius: 10px;
+
+
+/* #FFFFFF 30% */
+
+width: 79px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 15 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 666px;
+top: 758px;
+
+/* White-10 */
+background: rgba(255, 255, 255, 0.1);
+border-radius: 10px;
+
+
+/* #FFFFFF 10% */
+
+width: 77px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 16 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 666px;
+top: 821px;
+
+/* White-5 */
+background: rgba(255, 255, 255, 0.05);
+border-radius: 10px;
+
+
+/* #FFFFFF 5% */
+
+width: 71px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 9 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 363px;
+top: 527px;
+
+/* Additional 25 */
+background: #DFECF7;
+border-radius: 10px;
+
+
+/* #DFECF6 */
+
+width: 54px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 5 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 212px;
+top: 527px;
+
+/* Additional 50 */
+background: #B7C4D8;
+border-radius: 10px;
+
+
+/* #13294b */
+
+width: 51px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 6 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 60px;
+top: 527px;
+
+/* Additional 100 */
+background: #879DBF;
+border-radius: 10px;
+
+
+/* #13294b */
+
+width: 51px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 11 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 364px;
+top: 309px;
+
+/* Tertiary 50 */
+background: #4B6A9B;
+border-radius: 10px;
+
+
+/* 4B6A9B */
+
+width: 47px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* head */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+
+
+/* bg */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+background: #13294B;
+
+
+/* logo-bg */
+
+position: absolute;
+width: 154px;
+height: 66px;
+left: 819px;
+top: 0px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 30px 30px;
+
+
+/* logo */
+
+position: absolute;
+width: 80.8px;
+height: 24px;
+left: 855px;
+top: 17px;
+
+background: url(download.png);
+
+
+/* Colors */
+
+position: absolute;
+width: 58px;
+height: 23px;
+left: 48px;
+top: 49px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+color: #FFFFFF;
+
+
+
+/* v.0.1 */
+
+position: absolute;
+width: 37px;
+height: 19px;
+left: 48px;
+top: 85px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: rgba(255, 255, 255, 0.2);
+
+
+
+/* Primary */
+
+position: absolute;
+width: 44px;
+height: 15px;
+left: 60px;
+top: 201px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+
+/* Secondary */
+
+position: absolute;
+width: 62px;
+height: 15px;
+left: 212px;
+top: 201px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+
+/* Tertiary */
+
+position: absolute;
+width: 44px;
+height: 15px;
+left: 364px;
+top: 201px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+
+/* Additional */
+
+position: absolute;
+width: 57px;
+height: 15px;
+left: 60px;
+top: 483px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #13294B;
+
+
+
+/* Frame 7 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 212px;
+top: 681px;
+
+/* Excel */
+background: #138044;
+border-radius: 10px;
+
+
+/* #13294b */
+
+width: 51px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 6 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 364px;
+top: 681px;
+
+/* Word */
+background: #0048AE;
+border-radius: 10px;
+
+
+/* #13294b */
+
+width: 51px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 47px 27px;
+gap: 10px;
+
+position: absolute;
+width: 140px;
+height: 48px;
+left: 532px;
+top: 245px;
+
+/* Linear Grad #2 */
+background: linear-gradient(96.7deg, #4EC3E0 0%, #298FC2 100%);
+border-radius: 10px;
+
+
+/* Grad */
+
+width: 28px;
+height: 15px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 400;
+font-size: 12px;
+line-height: 15px;
+/* identical to box height */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;

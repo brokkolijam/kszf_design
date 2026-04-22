@@ -1,0 +1,4222 @@
+/* Cards */
+
+position: relative;
+width: 1021px;
+height: 3388px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+
+/* head */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+
+
+/* bg */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+background: #13294B;
+
+
+/* logo-bg */
+
+position: absolute;
+width: 154px;
+height: 66px;
+left: 819px;
+top: 0px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 30px 30px;
+
+
+/* logo */
+
+position: absolute;
+width: 80.8px;
+height: 24px;
+left: 855px;
+top: 17px;
+
+background: url(download.png);
+
+
+/* Cards */
+
+position: absolute;
+width: 52px;
+height: 23px;
+left: 48px;
+top: 49px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+color: #FFFFFF;
+
+
+
+/* v.0.1 */
+
+position: absolute;
+width: 37px;
+height: 19px;
+left: 48px;
+top: 85px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: rgba(255, 255, 255, 0.2);
+
+
+
+/* Card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 419px;
+height: 124px;
+left: 72px;
+top: 1247px;
+
+
+
+/* Top */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 16px 24px;
+gap: 10px;
+
+width: 419px;
+height: 54px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Kapcsolat */
+
+width: 59px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 16px;
+
+width: 419px;
+height: 70px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 0px 1px 1px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px 0px 10px 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Keler-Button */
+
+width: 371px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 77.63%;
+top: 0%;
+bottom: 0%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+
+/* Card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 419px;
+height: 265px;
+left: 72px;
+top: 1426px;
+
+
+
+/* Top */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 16px 24px;
+gap: 10px;
+
+width: 419px;
+height: 54px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Ami még érdekelheti: */
+
+width: 132px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 16px;
+
+width: 419px;
+height: 211px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 0px 1px 1px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px 0px 10px 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 76 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 16px;
+gap: 16px;
+
+width: 371px;
+height: 163px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 12px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 75 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 339px;
+height: 93px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* MIFID II. / MIFIR */
+
+width: 116px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam... */
+
+width: 339px;
+height: 66px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Keler-Button */
+
+width: 339px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 82.6%;
+top: 0%;
+bottom: 0%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+
+/* Card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 858px;
+height: 330px;
+left: 72px;
+top: 1851px;
+
+
+
+/* Top */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 16px 24px;
+gap: 10px;
+
+width: 858px;
+height: 51px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Promobox */
+
+width: 76px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 16px;
+
+width: 858px;
+height: 279px;
+
+background: linear-gradient(94.89deg, #298FC2 0%, rgba(41, 143, 194, 0) 100%), url(test002), linear-gradient(96.7deg, #298FC2 0%, #4EC3E0 100%);
+/* Additional 25 */
+border-width: 0px 1px 1px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px 0px 10px 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 810px;
+height: 231px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 231px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Milyen előnyökkel jár? */
+
+width: 169px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 582px;
+height: 196px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 68px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 68px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco */
+
+width: 546px;
+height: 66px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Group 2 */
+
+width: 212px;
+height: 180px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 180px;
+height: 180px;
+left: 614px;
+top: 0px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 16px 100px;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 180px;
+height: 180px;
+left: 598px;
+top: 0px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 16px 100px;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 180px;
+height: 180px;
+left: 630px;
+top: 0px;
+
+background: url(.jpg), #FFFFFF;
+/* White */
+border: 3px solid #FFFFFF;
+border-radius: 16px 100px;
+
+
+/* Card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 858px;
+height: 330px;
+left: 72px;
+top: 2189px;
+
+
+
+/* Top */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 16px 24px;
+gap: 10px;
+
+width: 858px;
+height: 51px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Promobox */
+
+width: 76px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 16px;
+
+width: 858px;
+height: 279px;
+
+background: linear-gradient(94.89deg, #4EC3E0 0%, rgba(78, 195, 224, 0) 100%), url(test002), linear-gradient(96.7deg, #4EC3E0 0%, #298FC2 100%);
+/* Additional 25 */
+border-width: 0px 1px 1px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px 0px 10px 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 810px;
+height: 231px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 231px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Milyen előnyökkel jár? */
+
+width: 169px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 8px;
+
+width: 582px;
+height: 196px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 68px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 68px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco */
+
+width: 546px;
+height: 66px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Element */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 582px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* check-circle */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* White */
+border: 2px solid #FFFFFF;
+
+
+/* text */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 2px 0px 0px;
+gap: 10px;
+
+width: 546px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit. */
+
+width: 546px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White-80 */
+color: rgba(255, 255, 255, 0.8);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Group 2 */
+
+width: 212px;
+height: 180px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 180px;
+height: 180px;
+left: 614px;
+top: 0px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 16px 100px;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 180px;
+height: 180px;
+left: 598px;
+top: 0px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 16px 100px;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 180px;
+height: 180px;
+left: 630px;
+top: 0px;
+
+background: url(.jpg), #FFFFFF;
+/* White */
+border: 3px solid #FFFFFF;
+border-radius: 16px 100px;
+
+
+/* Card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 901px;
+height: 190px;
+left: 72px;
+top: 509px;
+
+
+
+/* Top */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 24px;
+gap: 10px;
+
+width: 901px;
+height: 67px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* További információ */
+
+width: 853px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 2px;
+
+width: 901px;
+height: 123px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 0px 1px 1px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px 0px 10px 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Ha szolgáltatásunkat igénybe kívánja venni, kérjük, keresse Ügyfélszolgálatunkat hétfőtől péntekig 9.00 és 15.00 óra között. */
+
+width: 853px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Sep line */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+gap: 10px;
+
+width: 853px;
+height: 17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Separate-line */
+
+width: 853px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Phone */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 24px;
+
+width: 519px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 136px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 48 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* phone */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.8%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.63%;
+
+/* Additional 100 */
+border: 2px solid #879DBF;
+
+
+/* 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 96px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* +36 1 483 6180 */
+
+width: 96px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 144px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 48 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* smartphone */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 8.33%;
+bottom: 8.34%;
+
+/* Additional 100 */
+border: 2px solid #879DBF;
+
+
+/* 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 104px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* +36 30 481 4331 */
+
+width: 104px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 191px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 48 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px;
+gap: 10px;
+
+width: 32px;
+height: 32px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* mail */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 16.67%;
+bottom: 16.66%;
+
+/* Additional 100 */
+border: 2px solid #879DBF;
+
+
+/* 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 151px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* ugyfelszolgalat@keler.hu */
+
+width: 151px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 901px;
+height: 137px;
+left: 72px;
+top: 735px;
+
+
+
+/* Top */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 24px;
+gap: 10px;
+
+width: 901px;
+height: 67px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Kapcsolódó letölthető dokumentumok: */
+
+width: 853px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 16px;
+
+width: 901px;
+height: 70px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 0px 1px 1px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px 0px 10px 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Ha szolgáltatásunkat igénybe kívánja venni, kérjük, keresse Ügyfélszolgálatunkat hétfőtől péntekig 9.00 és 15.00 óra között. */
+
+width: 853px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* TopContent */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px 24px 12px;
+gap: 16px;
+
+position: absolute;
+width: 847px;
+height: 102px;
+left: 72px;
+top: 1720px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 0px;
+
+
+/* 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 2px;
+
+width: 799px;
+height: 66px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 67 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 4px;
+
+width: 799px;
+height: 23px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Keler KSZF Általános üzletszabályzat */
+
+width: 799px;
+height: 23px;
+
+/* Trebuchet-B-20 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 1;
+
+
+/* Sep line */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+gap: 10px;
+
+width: 799px;
+height: 17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Separate-line */
+
+width: 799px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* Breadcrumbs */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 24px;
+
+width: 552px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Breadcrumbs */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 552px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 2748 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px 10px;
+gap: 16px;
+
+width: 96px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* AL */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 76px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* arrow-narrow-left 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* Secondary */
+background: #4EC3E0;
+
+
+/* Frame 2747 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+width: 52px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Vissza */
+
+width: 35px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 4409 */
+
+width: 1px;
+height: 18px;
+
+/* Additional 25 */
+background: #DFECF7;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* AL */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 118px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Menu */
+
+width: 94px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* arrow-narrow-right 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* Additional 100 */
+background: #879DBF;
+
+
+/* AL */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+width: 100px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Menu */
+
+width: 76px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* arrow-narrow-right 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* Additional 100 */
+background: #879DBF;
+
+
+/* AL */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+display: none;
+width: 55px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Menu */
+
+width: 31px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* arrow-narrow-right 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* Additional 100 */
+background: #879DBF;
+
+
+/* AL */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+display: none;
+width: 55px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Menu */
+
+width: 31px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* arrow-narrow-right 1 */
+
+width: 16px;
+height: 16px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* Additional 100 */
+background: #879DBF;
+
+
+/* Here */
+
+width: 214px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* Card */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 328px;
+height: 291px;
+left: 520px;
+top: 1248px;
+
+
+
+/* Top */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 16px 24px;
+gap: 10px;
+
+width: 328px;
+height: 54px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Kérdése van? */
+
+width: 81px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 24px;
+gap: 10px;
+
+width: 328px;
+height: 237px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 0px 1px 1px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 0px 0px 10px 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Img */
+
+width: 280px;
+height: 125px;
+
+background: url(), #DFECF7;
+border-radius: 10px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Keler-Button */
+
+width: 280px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 70.36%;
+top: 0%;
+bottom: 0%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+
+/* Keler-Button */
+
+width: 280px;
+height: 22px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 56.43%;
+top: 0%;
+bottom: 0%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+
+/* Frame 2753 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+
+position: absolute;
+width: 428px;
+height: 88px;
+left: 73px;
+top: 2542px;
+
+
+
+/* Frame 2752 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 7px 0px 10px;
+gap: 10px;
+
+width: 8px;
+height: 88px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Ellipse 2 */
+
+width: 8px;
+height: 8px;
+
+/* Secondary */
+background: #4EC3E0;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Nemzeti zászlóshajóként funkcionáló központi szerződő félként a magyar gazdaság tőke- és árupiacain működő piacműködtetők támogatása a piacok fejlődése, stabilitása, biztonsága és hatékonyságának növelése érdekében. */
+
+width: 404px;
+height: 88px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Contact-personal */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 12px;
+
+position: absolute;
+width: 630px;
+height: 174px;
+left: 74px;
+top: 174px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px 10px 10px 68px;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+width: 117px;
+height: 150px;
+
+background: url(Pavlics Babett_900x1350), #DFECF7;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 12px 60px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: flex-start;
+padding: 0px 0px 0px 16px;
+
+width: 489px;
+height: 150px;
+
+background: #FFFFFF;
+border-radius: 0px 12px 12px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 1;
+
+
+/* 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 473px;
+height: 41px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Kecskésné Pavlics Babett */
+
+width: 187px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* vezérigazgató */
+
+width: 473px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Sep line */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+gap: 10px;
+
+width: 473px;
+height: 17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Separate-line */
+
+width: 473px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 132px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* kelerccp@kelerkszf.hu */
+
+width: 132px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* +36 1 483 6180 */
+
+width: 87px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Contact-personal */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 12px;
+gap: 16px;
+
+position: absolute;
+width: 243px;
+height: 292px;
+left: 730px;
+top: 174px;
+
+background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 78.06%), url(1d3), #FFFFFF;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 12px;
+
+
+/* Img */
+
+box-sizing: border-box;
+
+width: 117px;
+height: 150px;
+
+background: url(Pavlics Babett_900x1350), #DFECF7;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 12px 60px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px 16px;
+
+width: 219px;
+height: 102px;
+
+border-radius: 0px 12px 12px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 187px;
+height: 41px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Kecskésné Pavlics Babett */
+
+width: 187px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+text-align: center;
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* vezérigazgató */
+
+width: 187px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+text-align: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Sep line */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+gap: 10px;
+
+width: 187px;
+height: 17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Separate-line */
+
+width: 187px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+
+width: 187px;
+height: 44px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* kelerccp@kelerkszf.hu */
+
+width: 132px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+text-align: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* +36 1 483 6180 */
+
+width: 87px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+text-align: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Contact-personal */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 16px;
+gap: 10px;
+
+position: absolute;
+width: 272.5px;
+height: 269px;
+left: 72px;
+top: 908px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border: 1px solid #DFECF7;
+border-radius: 10px;
+
+
+/* Frame 2844 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 24px;
+gap: 10px;
+
+width: 86px;
+height: 86px;
+
+/* Additional 10 */
+background: #EFF7FD;
+border-radius: 500px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* file-07 1 */
+
+width: 38px;
+height: 38px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Secondary */
+background: #4EC3E0;
+
+
+/* Data */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 240.5px;
+height: 89px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+width: 240.5px;
+height: 89px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Monori Adriána */
+
+width: 72px;
+height: 19px;
+
+/* Trebuchet-B-16 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna. */
+
+width: 240.5px;
+height: 66px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+text-align: center;
+
+/* Tertiary 50 */
+color: #4B6A9B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Sep line */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 8px 0px;
+gap: 10px;
+
+display: none;
+width: 611px;
+height: 17px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Separate-line */
+
+width: 339px;
+height: 1px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Line */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Additional 25 */
+background: #DFECF7;
+
+
+/* 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 0px;
+gap: 4px;
+
+display: none;
+width: 171px;
+height: 48px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* monori.adriana@kelerkszf.hu */
+
+width: 171px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* +36 1 483 6180 */
+
+width: 87px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Tertiary */
+color: #13294B;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Keler-Button */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+width: 240.5px;
+height: 42px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 60px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Button */
+
+width: 43px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;

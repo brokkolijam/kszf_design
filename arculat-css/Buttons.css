@@ -1,0 +1,3054 @@
+/* Buttons */
+
+position: relative;
+width: 2106px;
+height: 1150px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+
+/* Frame 47 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 539px;
+top: 752px;
+
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Frame 60 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 41px;
+height: 41px;
+left: 1166px;
+top: 751px;
+
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+width: 1631px;
+height: 219px;
+left: 19px;
+top: 418px;
+
+/* Tertiary */
+background: #13294B;
+border-radius: 30px;
+
+
+/* Keler-Button */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 1318px;
+height: 652px;
+left: 167px;
+top: 158px;
+
+border: 1px dashed #9747FF;
+border-radius: 5px;
+
+
+/* Type=Link, Dark or Light=onLight, State=Disabled, Company=Keler */
+
+position: absolute;
+width: 41px;
+height: 15px;
+left: 484px;
+top: 196px;
+
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: -46.67%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 100 */
+color: #879DBF;
+
+
+
+/* Type=Link, Dark or Light=onLight, State=Disabled, Company=KSZF */
+
+position: absolute;
+width: 41px;
+height: 15px;
+left: 1111px;
+top: 196px;
+
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: -46.67%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 100 */
+color: #879DBF;
+
+
+
+/* Type=Default, Dark or Light=onLight, State=Disabled, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 460px;
+top: 20px;
+
+/* Additional 100 */
+background: #879DBF;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 10 */
+color: #EFF7FD;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Default, Dark or Light=onLight, State=Disabled, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1087px;
+top: 20px;
+
+/* Additional 100 */
+background: #879DBF;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 10 */
+color: #EFF7FD;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onLight, State=Disabled, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 460px;
+top: 102px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 100 */
+border: 2px solid #879DBF;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onLight, State=Disabled, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1087px;
+top: 102px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 100 */
+border: 2px solid #879DBF;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=onlyIcon, Dark or Light=onLight, State=Disabled, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 6px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 484px;
+top: 597px;
+
+/* Additional 100 */
+background: #879DBF;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Type=onlyIcon, Dark or Light=onLight, State=Disabled, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 6px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 1117px;
+top: 595px;
+
+/* Additional 100 */
+background: #879DBF;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Type=Default, Dark or Light=onDark, State=Disabled, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 460px;
+top: 307px;
+
+/* Additional 100 */
+background: #879DBF;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 10 */
+color: #EFF7FD;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Default, Dark or Light=onDark, State=Disabled, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1087px;
+top: 299px;
+
+/* Additional 100 */
+background: #879DBF;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Additional 10 */
+color: #EFF7FD;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onDark, State=Disabled, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 460px;
+top: 389px;
+
+/* White-30 */
+border: 2px solid rgba(255, 255, 255, 0.3);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White-30 */
+color: rgba(255, 255, 255, 0.3);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onDark, State=Disabled, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1087px;
+top: 389px;
+
+/* White-30 */
+border: 2px solid rgba(255, 255, 255, 0.3);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White-30 */
+color: rgba(255, 255, 255, 0.3);
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=onlyIcon, Dark or Light=onLight, State=Default, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 6px;
+gap: 10px;
+
+position: absolute;
+width: 32px;
+height: 32px;
+left: 44px;
+top: 597px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Type=onlyIcon, Dark or Light=onLight, State=Default, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 6px;
+gap: 10px;
+
+position: absolute;
+width: 32px;
+height: 32px;
+left: 664px;
+top: 597px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Type=Default, Dark or Light=onLight, State=Default, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 20px;
+top: 20px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Default, Dark or Light=onLight, State=Default, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 640px;
+top: 20px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onLight, State=Default, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 20px;
+top: 102px;
+
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary */
+color: #298FC2;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onLight, State=Default, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 640px;
+top: 102px;
+
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Link, Dark or Light=onLight, State=Default, Company=Keler */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 44px;
+top: 196px;
+
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary */
+color: #298FC2;
+
+
+
+/* Type=Link, Dark or Light=onLight, State=Default, Company=KSZF */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 664px;
+top: 196px;
+
+
+
+/* Button */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+
+/* Type=Default, Dark or Light=onDark, State=Default, Company=Keler */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 20px;
+top: 307px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Default, Dark or Light=onDark, State=Default, Company=KSZF */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 640px;
+top: 307px;
+
+/* White */
+background: #FFFFFF;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onDark, State=Default, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 20px;
+top: 389px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Type=Outlined, Dark or Light=onDark, State=Default, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 640px;
+top: 389px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* head */
+
+position: absolute;
+width: 2106px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+
+
+/* bg */
+
+position: absolute;
+width: 2106px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+background: #13294B;
+
+
+/* logo-bg */
+
+position: absolute;
+width: 154px;
+height: 66px;
+left: 1901px;
+top: 0px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 30px 30px;
+
+
+/* logo */
+
+position: absolute;
+width: 80.8px;
+height: 24px;
+left: 1937px;
+top: 17px;
+
+background: url(download.png);
+
+
+/* Buttons */
+
+position: absolute;
+width: 72px;
+height: 23px;
+left: 48px;
+top: 49px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+color: #FFFFFF;
+
+
+
+/* v.0.1 */
+
+position: absolute;
+width: 37px;
+height: 19px;
+left: 48px;
+top: 85px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: rgba(255, 255, 255, 0.2);
+
+
+
+/* Primary */
+
+position: absolute;
+width: 55px;
+height: 26px;
+left: 48px;
+top: 184px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+color: #000000;
+
+
+
+/* Outlined */
+
+position: absolute;
+width: 62px;
+height: 26px;
+left: 48px;
+top: 266px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+color: #000000;
+
+
+
+/* Link */
+
+position: absolute;
+width: 30px;
+height: 26px;
+left: 48px;
+top: 354px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+color: #000000;
+
+
+
+/* Primary */
+
+position: absolute;
+width: 55px;
+height: 26px;
+left: 48px;
+top: 471px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+color: #FFFFFF;
+
+
+
+/* Icon */
+
+position: absolute;
+width: 30px;
+height: 26px;
+left: 48px;
+top: 764px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+color: #000000;
+
+
+
+/* Outlined */
+
+position: absolute;
+width: 62px;
+height: 26px;
+left: 48px;
+top: 553px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+color: #FFFFFF;
+
+
+
+/* Frame 19 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 516px;
+top: 176px;
+
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Frame 48 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 1140px;
+top: 176px;
+
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Frame 20 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 516px;
+top: 258px;
+
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Frame 52 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 1140px;
+top: 256px;
+
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 542px;
+top: 354px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary */
+color: #298FC2;
+
+
+
+/* Button */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 1166px;
+top: 351px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+
+/* Button */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 318px;
+top: 354px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary 50 */
+color: #3FA8DC;
+
+
+
+/* Button */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 942px;
+top: 351px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary-50 */
+color: #6AD3ED;
+
+
+
+/* Button */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 430px;
+top: 354px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary 25 */
+color: #68BEE9;
+
+
+
+/* Button */
+
+position: absolute;
+width: 41px;
+height: 22px;
+left: 1054px;
+top: 351px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary-25 */
+color: #88DFF4;
+
+
+
+/* Frame 17 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 518px;
+top: 178px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 49 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1142px;
+top: 178px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 22 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 518px;
+top: 260px;
+
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary */
+color: #298FC2;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 53 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1142px;
+top: 258px;
+
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 15 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 294px;
+top: 178px;
+
+/* Primary 50 */
+background: #3FA8DC;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 50 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 918px;
+top: 178px;
+
+/* Secondary-50 */
+background: #6AD3ED;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 23 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 294px;
+top: 260px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary */
+color: #298FC2;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 54 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 918px;
+top: 258px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 18 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 406px;
+top: 178px;
+
+/* Primary 25 */
+background: #68BEE9;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 51 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1030px;
+top: 178px;
+
+/* Secondary-25 */
+background: #88DFF4;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 24 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 406px;
+top: 260px;
+
+/* Additional 25 */
+background: #DFECF7;
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Primary */
+color: #298FC2;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 55 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1030px;
+top: 258px;
+
+/* Additional 25 */
+background: #DFECF7;
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* Secondary */
+color: #4EC3E0;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+position: absolute;
+width: 41px;
+height: 2px;
+left: 542px;
+top: 373px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 2px;
+
+
+/* Rectangle 3 */
+
+position: absolute;
+width: 41px;
+height: 2px;
+left: 1166px;
+top: 370px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 2px;
+
+
+/* Frame 26 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 516px;
+top: 463px;
+
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Frame 27 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 516px;
+top: 545px;
+
+/* Primary */
+border: 1px solid #298FC2;
+border-radius: 60px;
+
+
+/* Frame 56 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 1140px;
+top: 543px;
+
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Frame 44 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 318px;
+top: 755px;
+
+/* Primary 50 */
+background: #3FA8DC;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Frame 61 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 945px;
+top: 754px;
+
+/* Secondary-50 */
+background: #6AD3ED;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Frame 45 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 433px;
+top: 755px;
+
+/* Primary 25 */
+background: #68BEE9;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Frame 62 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 1060px;
+top: 754px;
+
+/* Secondary-25 */
+background: #88DFF4;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Frame 46 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 542px;
+top: 755px;
+
+/* Primary 25 */
+background: #68BEE9;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Frame 63 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 12px;
+gap: 10px;
+
+position: absolute;
+width: 35px;
+height: 35px;
+left: 1169px;
+top: 754px;
+
+/* Secondary-25 */
+background: #88DFF4;
+border-radius: 60px;
+
+
+/* arrow-narrow-right 1 */
+
+width: 20px;
+height: 20px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.88%;
+
+/* White */
+background: #FFFFFF;
+
+
+/* Frame 30 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 518px;
+top: 465px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 31 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 518px;
+top: 547px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 57 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1142px;
+top: 545px;
+
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 32 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 294px;
+top: 465px;
+
+/* Primary 50 */
+background: #3FA8DC;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 33 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 294px;
+top: 547px;
+
+/* White-5 */
+background: rgba(255, 255, 255, 0.05);
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 58 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 918px;
+top: 545px;
+
+/* White-5 */
+background: rgba(255, 255, 255, 0.05);
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 34 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 406px;
+top: 465px;
+
+/* Primary 25 */
+background: #68BEE9;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 35 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 406px;
+top: 547px;
+
+/* White-10 */
+background: rgba(255, 255, 255, 0.1);
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 59 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1030px;
+top: 545px;
+
+/* White-10 */
+background: rgba(255, 255, 255, 0.1);
+/* White-50 */
+border: 1px solid rgba(255, 255, 255, 0.5);
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 64 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 8px 24px;
+gap: 10px;
+
+position: absolute;
+width: 93px;
+height: 46px;
+left: 1140px;
+top: 463px;
+
+/* Secondary */
+border: 1px solid #4EC3E0;
+border-radius: 60px;
+
+
+/* Frame 65 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1142px;
+top: 465px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 66 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 918px;
+top: 465px;
+
+/* Secondary-50 */
+background: #6AD3ED;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 67 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 89px;
+height: 42px;
+left: 1030px;
+top: 465px;
+
+/* Secondary-25 */
+background: #88DFF4;
+border-radius: 60px;
+
+
+/* Button */
+
+width: 41px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;

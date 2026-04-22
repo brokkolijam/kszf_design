@@ -1,0 +1,1781 @@
+/* Icons */
+
+position: relative;
+width: 3547px;
+height: 477px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+
+/* head */
+
+position: absolute;
+width: 3547px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+
+
+/* bg */
+
+position: absolute;
+width: 3547px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+background: #13294B;
+
+
+/* logo-bg */
+
+position: absolute;
+width: 154px;
+height: 66px;
+left: 3306px;
+top: 0px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 30px 30px;
+
+
+/* logo */
+
+position: absolute;
+width: 80.8px;
+height: 24px;
+left: 3342px;
+top: 17px;
+
+background: url(download.png);
+
+
+/* Icons */
+
+position: absolute;
+width: 48px;
+height: 23px;
+left: 48px;
+top: 49px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+color: #FFFFFF;
+
+
+
+/* v.0.1 */
+
+position: absolute;
+width: 37px;
+height: 19px;
+left: 48px;
+top: 85px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: rgba(255, 255, 255, 0.2);
+
+
+
+/* Frame 78 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 13px;
+
+position: absolute;
+width: 1319px;
+height: 24px;
+left: 48px;
+top: 219px;
+
+
+
+/* alert-circle 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* arrow-narrow-right 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.89%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.89%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* arrow-narrow-left 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.89%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 20.83%;
+bottom: 20.89%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* check-circle 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* target-05 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* target-04 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* chevron-left */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 33.33%;
+right: 41.67%;
+top: 25%;
+bottom: 25%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* check 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.45%;
+right: 12.5%;
+top: 20.83%;
+bottom: 25%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.45%;
+right: 12.5%;
+top: 20.83%;
+bottom: 25%;
+
+background: #212121;
+
+
+/* chevron-left-double */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 8;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 29.17%;
+bottom: 29.17%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* chevron-right */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 9;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 41.67%;
+right: 33.33%;
+top: 25%;
+bottom: 25%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* minus-circle */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 10;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* printer */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 11;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2px solid #000000;
+
+
+/* chevron-right-double */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 12;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 25%;
+right: 25%;
+top: 29.17%;
+bottom: 29.17%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* marker-pin-01 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 13;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 16.67%;
+right: 16.67%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 2px solid #000000;
+
+
+/* search-md 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 14;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 8.34%;
+right: 8.38%;
+top: 8.34%;
+bottom: 8.38%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.34%;
+right: 8.38%;
+top: 8.34%;
+bottom: 8.38%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* phone */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 15;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.8%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.63%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* mail */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 16;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 16.67%;
+bottom: 16.67%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* download-03 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 17;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 4.17%;
+right: 4.17%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* chevron-down 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 18;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 33.28%;
+bottom: 33.33%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* menu-05 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 19;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 31.25%;
+bottom: 31.25%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 31.25%;
+bottom: 31.25%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* smartphone */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 20;
+flex-grow: 0;
+
+
+/* Icon */
+
+position: absolute;
+left: 20.83%;
+right: 20.83%;
+top: 8.33%;
+bottom: 8.33%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* file-attachment-05 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 21;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* x-close 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 22;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 20.78%;
+bottom: 20.88%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 20.83%;
+right: 20.78%;
+top: 20.78%;
+bottom: 20.88%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* check-circle */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 23;
+flex-grow: 0;
+
+
+/* check-circle */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Icon */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.31%;
+bottom: 8.36%;
+
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* file-shield-02 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 24;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 8.33%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 8.33%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* file-07 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 25;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* file-attachment-01 1 */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 26;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 8.33%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 12.5%;
+top: 4.17%;
+bottom: 4.17%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* _navbar-toggler-icon */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 27;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 13.33%;
+right: 13.33%;
+top: 23.33%;
+bottom: 23.33%;
+
+/* Tertiary */
+background: #13294B;
+/* Tertiary */
+border: 2px solid #13294B;
+
+
+/* caret-down-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 28;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 13.76%;
+right: 13.77%;
+top: 25%;
+bottom: 28.24%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* file-earmark-word-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 29;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+background: #13294B;
+
+
+/* file-earmark-zip-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 30;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 63.83%;
+right: 29.79%;
+top: 50.71%;
+bottom: 41.75%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* file-earmark-mat-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 31;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 53%;
+right: 42.58%;
+top: 54.33%;
+bottom: 39%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+/* Tertiary */
+background: #13294B;
+
+
+/* file-earmark-pdf-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 32;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+background: #13294B;
+
+
+/* file-earmark-excel-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 33;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+background: #13294B;
+
+
+/* file-earmark-diff-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 34;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+background: #13294B;
+
+
+/* file-earmark-check-fill */
+
+width: 24px;
+height: 24px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 35;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 12.5%;
+right: 12.5%;
+top: 0%;
+bottom: 0%;
+
+background: #13294B;
+
+
+/* Frame 356 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 129px;
+height: 32px;
+left: 48px;
+top: 311px;
+
+
+
+/* Country Flags/Asia/Japan */
+
+width: 32px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 47.62%;
+bottom: 14.29%;
+
+background: #E8252A;
+
+
+/* Rectangle 83 */
+
+position: absolute;
+left: 0%;
+right: 52.38%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #17579E;
+
+
+/* Czech Republic */
+
+width: 89px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* colour of country names */
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 384 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 88px;
+height: 32px;
+left: 197px;
+top: 306px;
+
+
+
+/* Country Flags/Asia/Japan */
+
+width: 32px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 61.91%;
+
+background: #E03D52;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 61.9%;
+bottom: 14.29%;
+
+background: #5A9165;
+
+
+/* Hungary */
+
+width: 48px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* colour of country names */
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 449 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 94px;
+height: 32px;
+left: 305px;
+top: 311px;
+
+
+
+/* Country Flags/Asia/Japan */
+
+width: 32px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Mask */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border-radius: 4px;
+
+
+/* Mask */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border-radius: 4px;
+
+
+/* Mask */
+
+position: absolute;
+left: 47.62%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #E5253D;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 66.67%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #0A3D9C;
+
+
+/* Rectangle 2 Copy */
+
+position: absolute;
+left: 33.33%;
+right: 33.33%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFD955;
+
+
+/* Romania */
+
+width: 54px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* colour of country names */
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 462 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 117px;
+height: 32px;
+left: 419px;
+top: 311px;
+
+
+
+/* Country Flags/Asia/Japan */
+
+width: 32px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 61.91%;
+
+background: #35CE4F;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 61.9%;
+bottom: 14.29%;
+
+background: #1C87DB;
+
+
+/* Sierra Leone */
+
+width: 77px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* colour of country names */
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 464 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 8px;
+
+position: absolute;
+width: 92px;
+height: 32px;
+left: 556px;
+top: 311px;
+
+
+
+/* Country Flags/Asia/Japan */
+
+width: 32px;
+height: 32px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Mask */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 14.29%;
+bottom: 14.29%;
+
+background: #FFFFFF;
+border: 1px solid #F5F5F5;
+border-radius: 4px;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 38.1%;
+bottom: 38.1%;
+
+background: #0C47B7;
+
+
+/* Rectangle 2 */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 61.9%;
+bottom: 14.29%;
+
+background: #E53B35;
+
+
+/* Mask */
+
+position: absolute;
+left: 19.23%;
+right: 47.8%;
+top: 28.57%;
+bottom: 28.94%;
+
+background: #F73744;
+border: 2.66667px solid #FFFFFF;
+
+
+/* Mask */
+
+position: absolute;
+left: 19.23%;
+right: 47.8%;
+top: 28.57%;
+bottom: 28.94%;
+
+background: #F73744;
+border: 2.66667px solid #FFFFFF;
+
+
+/* Rectangle 1694 */
+
+position: absolute;
+left: 26.19%;
+right: 54.76%;
+top: 33.33%;
+bottom: 38.1%;
+
+background: #FFFFFF;
+border-radius: 0.666667px;
+
+
+/* Path */
+
+position: absolute;
+left: 21.43%;
+right: 50%;
+top: 61.9%;
+bottom: 23.81%;
+
+background: #1251A1;
+
+
+/* Oval 216 */
+
+position: absolute;
+left: 30.95%;
+right: 59.52%;
+top: 59.52%;
+bottom: 30.95%;
+
+background: #1251A1;
+
+
+/* Slovakia */
+
+width: 52px;
+height: 22px;
+
+/* Trebuchet-R-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 400;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+
+/* colour of country names */
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;

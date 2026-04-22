@@ -1,0 +1,891 @@
+/* Tab */
+
+position: relative;
+width: 1021px;
+height: 419px;
+
+background: #FFFFFF;
+border-radius: 30px;
+
+
+/* head */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+
+
+/* bg */
+
+position: absolute;
+width: 1021px;
+height: 121px;
+left: 0px;
+top: 0px;
+
+background: #13294B;
+
+
+/* logo-bg */
+
+position: absolute;
+width: 154px;
+height: 66px;
+left: 819px;
+top: 0px;
+
+background: #FFFFFF;
+border-radius: 0px 0px 30px 30px;
+
+
+/* logo */
+
+position: absolute;
+width: 80.8px;
+height: 24px;
+left: 855px;
+top: 17px;
+
+background: url(download.png);
+
+
+/* Tab */
+
+position: absolute;
+width: 33px;
+height: 23px;
+left: 48px;
+top: 49px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 20px;
+line-height: 23px;
+
+color: #FFFFFF;
+
+
+
+/* v.0.1 */
+
+position: absolute;
+width: 37px;
+height: 19px;
+left: 48px;
+top: 85px;
+
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 16px;
+line-height: 19px;
+/* identical to box height */
+
+color: rgba(255, 255, 255, 0.2);
+
+
+
+/* Keler-TabElements */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 925px;
+height: 75px;
+left: 48px;
+top: 183px;
+
+border: 1px dashed #9747FF;
+border-radius: 5px;
+
+
+/* State=Default, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+position: absolute;
+width: 77px;
+height: 42px;
+left: 20px;
+top: 20px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Default, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+position: absolute;
+width: 77px;
+height: 42px;
+left: 362px;
+top: 20px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Selected, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+position: absolute;
+width: 77px;
+height: 35px;
+left: 265px;
+top: 20px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+width: 29px;
+height: 2px;
+
+/* Primary */
+background: #298FC2;
+border-radius: 2px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* State=Selected, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+position: absolute;
+width: 77px;
+height: 35px;
+left: 607px;
+top: 20px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Rectangle 1 */
+
+width: 29px;
+height: 2px;
+
+/* Secondary */
+background: #4EC3E0;
+border-radius: 2px;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* State=Hover, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 77px;
+height: 42px;
+left: 103px;
+top: 20px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Hover, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 77px;
+height: 42px;
+left: 445px;
+top: 20px;
+
+/* Additional 10 */
+background: #EFF7FD;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Active, Company=Keler */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 77px;
+height: 42px;
+left: 184px;
+top: 20px;
+
+/* Primary */
+background: #298FC2;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* State=Active, Company=KSZF */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+position: absolute;
+width: 77px;
+height: 42px;
+left: 526px;
+top: 20px;
+
+/* Secondary */
+background: #4EC3E0;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Keler-TabGroup */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-end;
+padding: 0px;
+
+position: absolute;
+width: 417px;
+height: 42px;
+left: 48px;
+top: 301px;
+
+
+
+/* Keler-TabElements */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 10px;
+
+width: 77px;
+height: 42px;
+
+/* Primary */
+background: #298FC2;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* White */
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Sepline */
+
+width: 8px;
+height: 1px;
+
+/* Additional 25 */
+background: #DFECF7;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Keler-TabElements */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+width: 77px;
+height: 42px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Sepline */
+
+width: 8px;
+height: 1px;
+
+/* Additional 25 */
+background: #DFECF7;
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Keler-TabElements */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+width: 77px;
+height: 42px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Sepline */
+
+width: 8px;
+height: 1px;
+
+/* Additional 25 */
+background: #DFECF7;
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+
+
+/* Keler-TabElements */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+width: 77px;
+height: 42px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Sepline */
+
+width: 8px;
+height: 1px;
+
+/* Additional 25 */
+background: #DFECF7;
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+flex-grow: 0;
+
+
+/* Keler-TabElements */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 10px 24px;
+gap: 2px;
+
+width: 77px;
+height: 42px;
+
+/* White */
+background: #FFFFFF;
+/* Additional 25 */
+border-width: 1px 1px 0px 1px;
+border-style: solid;
+border-color: #DFECF7;
+border-radius: 12px 12px 0px 0px;
+
+/* Inside auto layout */
+flex: none;
+order: 8;
+flex-grow: 0;
+
+
+/* Tab1 */
+
+width: 29px;
+height: 22px;
+
+/* Trebuchet-B-13 */
+font-family: 'Trebuchet MS';
+font-style: normal;
+font-weight: 700;
+font-size: 13px;
+line-height: 170%;
+/* or 22px */
+display: flex;
+align-items: center;
+
+/* Additional 100 */
+color: #879DBF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
