@@ -223,6 +223,6 @@ Ha nem tudod, melyik csatornára írsz, használd ezt a tesztet:
 
 - [[Honlap_style]] – Honlap stílusútmutató (részletes)
 - [[LinkedIn_style.md]] – LinkedIn stílusútmutató (részletes)
-- [[CCP_Glossary_HU-EN]] – Terminológia szótár
+- [[Master_Glossary_HU-EN]] – Terminológia szótár
 - [[Comms_strategy.md]] – Kommunikációs stratégia
-- [[Regulatory_references-md]] – Jogszabályi hivatkozások
+- [[Regulatory_references]] – Jogszabályi hivatkozások

@@ -1,13 +1,23 @@
+---
+type: style
+status: active
+channel: linkedin
+language: en
+owner: fanni
+review_cycle: quarterly
+last_verified: 2026-05-18
+---
+
 KELER CCP LinkedIn Style Guide
 Document Purpose: Defines HOW we write on LinkedIn. Voice, tone, structure, and specific do’s/don’ts.
 **Related Documents:**
-- [[Comms_strategy.md]] – WHAT and WHEN to post (strategy, cadence, campaigns)
-- [[Regulatory_references-md]] – HOW to cite regulations correctly
-- [[Fanni_personal_style]] – Personal style prompts (for non-corporate writing)
+- [[Comms_strategy]] – WHAT and WHEN to post (strategy, cadence, campaigns)
+- [[Regulatory_references]] – HOW to cite regulations correctly
+- [[Fanni_personal_style]] – Adapter entrypoint for personal / non-corporate writing; canonical Fanni rules live under `06_AI_Research_and_Skills/01_Stílusguide/`
 - [[Honlap_style]] – Website content style (Hungarian)
 - [[Honlap_vs_LinkedIn_comparison]] – Differences between website and LinkedIn
-- [[CCP_Glossary_HU-EN]] – Terminology reference
-- [[AI_Slop_Utmutato.md]] – Comprehensive guide on avoiding AI-generated garbage terminology and structural slop
+- [[Master_Glossary_HU-EN]] – Terminology reference
+- [[AI_Slop_Utmutato.md]] – Anti-slop guardrail used together with the canonical universal writing layer
 
 CORE TONE
 Expert, but accessible.
@@ -78,7 +88,7 @@ Good closings:
 	•	Human, direct: "See you in the markets."
 	•	Benefit-driven: "Come for a coffee, leave with a solution."
 	•	Factual summary: "371 TWh cleared. Zero defaults."
-	•	Forward-looking: "2025 is live. What's next?"
+	•	Forward-looking: "The new setup is live. What's next?"
 	•	Invitation: "Questions? DM us."
 
 Bad closings:
@@ -112,7 +122,7 @@ Structure:
 
 Example (from 2025 in numbers post):
 "3 new settlement banks
-Raiffeisen Bank Hungary, UniCredit Bank Hungary, and UniCredit Bulbank joined OTP Bank and MBH Bank. Five banks, two currencies (EUR, HUF)."
+Raiffeisen Bank Hungary, UniCredit Bank Hungary, and UniCredit Bulbank joined OTP Bank and MBH Bank. Five banks now support EUR and HUF settlement."
 
 Why it works: Number grabs attention, context explains significance, final phrase adds rhythm.
 
@@ -319,8 +329,83 @@ DON'T:
 
 ---
 
+PEOPLE CONTENT STYLE
+For posts featuring KELER CCP colleagues, leadership, or external series (e.g., EACH Women in Clearing).
+CORE PRINCIPLE:
+People content follows the same voice as all other KELER CCP content: expert, concrete, no fluff.
+A post about a person is not an exception to the No Bullshit Rule — it is the hardest test of it.
+
+THE ALANY TEST
+Before publishing, ask: if this person saw the post, would they be proud — or just relieved?
+"Can live with it" is not the bar. Pride is the bar.
+What kills pride:
+
+Overselling ("Csilla inspires us every day")
+Self-correction narratives ("she had to unlearn X") without the full arc
+Generic leadership language that could describe anyone
+Inspiration framing ("precious contribution", "role model")
+
+What builds pride:
+
+Concrete career data (years, role, institution)
+Their own words or specific points — not paraphrased into platitudes
+Institutional connection: what they do here, every day
+Expertise framed as strength, not as a journey toward adequacy
+
+
+REPOST VS. STANDALONE
+Repost with comment (e.g., EACH Women in Clearing):
+
+Use when an external organization posts the primary content
+The comment adds KELER CCP perspective — it does not repeat what's already there
+Length: 3-4 short paragraphs maximum
+Must include: institutional anchor (years, role), one specific point from the content, connection to KELER CCP's work
+Do NOT summarize the linked content — add to it
+
+Standalone People Post (e.g., promotion, milestone, internal spotlight):
+
+Use when KELER CCP is the primary publisher
+Longer is justified only if the content warrants it
+Structure: who they are (concrete) → what they do (specific) → why it matters (institutional, not inspirational)
+
+
+TONE CALIBRATION FOR PEOPLE CONTENT
+✅ DO:
+
+Use career data as anchor: "15 years in CCP risk management, the last six as CRO"
+Connect personal expertise to institutional work: "the decisions she describes are what she makes here every day"
+Let specific points from the content speak: quote or closely paraphrase real statements
+Frame expertise as strength: "deep expertise beats having the best answer in the room"
+
+❌ DON'T:
+
+Use inspiration language: "role model", "precious contribution", "journey", "inspires us"
+Frame growth as deficit: "had to unlearn", "struggled with", "finally realized"
+Write something that could apply to any professional at any company
+End with corporate pride: "We are proud to have Csilla on our team" → empty
+Use symmetrical three-point structures (On X / On Y / On Z) — reads as AI-generated
+
+
+EXAMPLE (Repost comment — EACH Women in Clearing)
+
+This month, EACH's Women in Clearing series features our Chief Risk Officer, Csilla Szanyi.
+Csilla has spent her entire career at KELER CCP — 15 years in CCP risk management, the last six as CRO. The decisions she describes, made under uncertainty with full accountability, are what she makes here every day.
+She also talks about visibility and why deep expertise beats having the best answer in the room.
+The full interview is linked in EACH's post above.
+#WomenInClearing #RiskManagement #EACH #CentralCounterparty #Clearing
+
+Why it works:
+
+Concrete anchor (15 years, CRO, KELER CCP)
+Institutional connection without corporate fluff
+One specific point from the interview, framed as strength
+No inspiration language, no three-point symmetry
+Closes with content reference, not pride statement
+
+---
+
 EDUCATION POST STYLE
-For explaining CCP concepts to gas market newcomers (CEEGEX, BGH, HUDEX audiences).
+For explaining CCP concepts to gas market newcomers (CEEGEX, BGH audiences).
 
 TARGET AUDIENCE:
 - Gas traders new to CCP clearing
@@ -370,6 +455,9 @@ WHEN TO USE TECHNICAL STRUCTURE:
 - Content covers a mechanism that behaves differently across market segments.
 - Audience includes both derivative and spot market participants.
 
+⚠️ BULLET SCAFFOLDING KERÜLENDŐ (expert-reviewed posztoknál):
+A "What changes at that step?" / "What has to work?" típusú retorikai kérdés + bullets struktúra gyengíti az expert authority-t. Validált tapasztalat: a Balancing Gas sorozatban az ilyen szerkezetű bekezdések mind folyó prózára lettek cserélve az expert review előtt, és a prózás verziók változtatás nélkül átmentek. Folyó érvelést használj bullet lista helyett, ha a téma szakmai közönségnek szól.
+
 EXAMPLE - Good educational post (concise format):
 "New to gas trading with a CCP? Here's the basics:
 When you trade on CEEGEX, KELER CCP steps in between you and your counterparty.
@@ -385,8 +473,42 @@ EXAMPLE - Bad educational post:
 "As a leading CCP provider, we leverage our expertise to deliver innovative clearing solutions 
 that transform your trading experience."
 
-Note: This section applies to CEEGEX, BGH, and HUDEX content.
+Note: This section applies to CEEGEX and BGH content.
 ECC/GCM content follows different guidelines (transitioning to BSE entity).
+
+---
+
+## HOLIDAY / OPERATIONAL NOTICE STYLE
+For informing clients about market closures and clearing service availability.
+
+**STRATEGIC DISTINCTION:**
+- **General Holidays (HU + Regional):** When multiple markets (e.g., BÉT, CEEGEX, BGH) are closed. Tone: Collective, brief.
+- **Market-Specific Holidays (e.g., BGH Gergyovden):** When only ONE market is closed while others remain operational. Tone: Comparative, focused on the distinction to avoid confusion.
+
+**CONTENT REQUIREMENTS:**
+- **Status First:** Clearly state what happens (e.g., "BGH clearing is paused").
+- **Holiday Schedule:** Date and name of the holiday.
+- **Affected vs. Unaffected:** 
+    - If specific: "This suspension *only* applies to [Market X]. [Market Y] and [Market Z] operate as usual."
+    - If general: "Will affect KELER Group's clearing and settlement calendar for regulated markets and energy markets."
+- **Resumption Date:** Explicitly state when normal operations continue.
+- **Documentation:** Always link to the KID (Client Information Document) for full details.
+
+**TONE:** 
+- Strictly operational and factual.
+- No "celebratory" or "marketing" fluff (unless explicitly asked to combine with a greeting).
+- Expert voice: "Plan accordingly for the long weekend."
+
+**EXAMPLE (General):**
+"The May 1st public holiday will affect KELER Group's clearing and settlement calendar for regulated markets and energy markets.
+May 1 (Friday) – May Day – Bank Holiday.
+Trading and clearing resume on Monday, May 4.
+Full details: [Link]"
+
+**EXAMPLE (Specific):**
+"Balkan Gas Hub (BGH) clearing is paused on May 6th.
+Due to a public holiday in Bulgaria, BGH services are temporarily suspended. This suspension only applies to the BGH market. Hungarian and GCM markets are operating as usual.
+Operations resume on May 7th."
 
 ---
 
@@ -651,6 +773,155 @@ Articles need a different close than feed posts.
 - Feed posts close with action or memorable line
 - Articles close with structural benefit or demonstrated proof
 
+---
+
+## EMPIRIKUS FINOMÍTÁSOK (Fanni-kalibrált szabályok)
+
+> Ez a szekció a 2026 április–május posztok AI draft vs. publikált verzió elemzéséből (Style_Calibration_Analysis_2026-05.md) nyert, adat-alapú finomításokat tartalmaz. Kiegészíti az alap szabályokat, nem felülírja.
+
+### F1 — Unicode formázás (NEM markdown)
+LinkedIn **nem rendereli** a markdown bold/italic jelölést (`**szöveg**`, `_szöveg_`).
+- ❌ **Just landed in Sofia.** — markdown bold, láthatatlan
+- ✅ 𝐉𝐮𝐬𝐭 𝐥𝐚𝐧𝐝𝐞𝐝 𝐢𝐧 𝐒𝐨𝐟𝐢𝐚. — unicode bold, renderel
+
+**Mikor alkalmazzuk:**
+- Az első sor / hook (event és operational poszt esetén)
+- Panel cím, session cím italic kiemeléskor
+
+**Eszköz:** YayText vagy LingoJam unicode konverter (az AI a sima szöveges verziót adja, a konverzió Fanni feladata vagy a poszt template jelzi a szükségletet).
+
+---
+
+### F2 — Hashtag maximum: 4 (kalibrált)
+Az alap szabály "max 5" → empirikusan Fanni **4 hashtagre** szerkeszt le a legtöbb esetben.
+
+**Törlési prioritás (ha csökkenteni kell):**
+1. #KELERCCP — az oldalból egyértelmű, általában törölve
+2. Lokáció hashtag (#Athens, #Budapest) — csak ha a szövegből NEM egyértelmű
+3. Széles általános hashtag (pl. #EnergyMarkets) — ha van specifikusabb
+
+**Kivétel:** Ha a lokáció a poszt lényege (#Sofia, #VITOSHA a snowy peaks posztban), a lokáció marad.
+
+---
+
+### F3 — Operatív Holiday Notice: KÖTELEZŐ template (nem narratív)
+Az AI hajlamos narratív struktúrát írni (pl. "BGH clearing is paused on May 6th. Due to a public holiday..."). Fanni mindig a template-re konvertál.
+
+**KÖTELEZŐ struktúra:**
+```
+𝐂í𝐦 – 𝐇𝐨𝐥𝐢𝐝𝐚𝐲/𝐎𝐩𝐞𝐫𝐚𝐭𝐢𝐯𝐞 𝐍𝐨𝐭𝐢𝐜𝐞 (unicode bold)
+
+[Context mondat — mi érintett és mikor]
+
+📅 Holiday schedule:
+ [Dátum] ([Nap]) – [Ünnep neve] – [Típus]
+
+[Resumption mondat]
+
+ℹ️ Full details: [URL]
+
+#HolidayNotice #[PiacNév] #[Ticker] #Clearing #KELERCCP
+```
+
+**NEM kell:**
+- "Questions? DM us." — helyette mindig ℹ️ link
+- "The member portal remains accessible for..." — felesleges
+- Narratív magyarázat az ünnep okáról
+
+---
+
+### F4 — Live Moment Framing (esemény közben)
+Ha a poszt az esemény KÖZBEN készül (nem előre), a framing mindig a valós pillanathoz igazodik. Az AI előre megírt szövege az előzetesen tervezett "wrap-up" vagy "arrival" szöveget adja — ezt Fanni újraírja.
+
+**Hatékony live framingek (magas ER%):**
+- "Just landed in [city]." — érkezés (7.37% ER)
+- "Heading to [city] for [event]." — úton (6.84% ER)
+- "Fresh from the Opening Panel at [event]!" — élő, pár perccel a panel után (13.44% ER 🔥)
+
+**A live post írásának jele:** Ha az eseménynek van konkrét, ma történt részlete (panel neve, résztvevők, meglepetés adat), az megy bele — nem a pre-planned szöveg.
+
+---
+
+### F5 — CEO/Babi láthatóság: Amplifier szabály
+Ha Babett Pavlics jelen van egy eseményen és van konkrét tartalma (panel, stage, keynote), a poszt köré épül.
+
+**Struktúra CEO-s posztnál:**
+1. Hook: mi történt (Fresh from / Just spoke at)
+2. Kik voltak a pódiumon (névszerint, cégekkel)
+3. Csapat elérhető: Fruzsina és Zsófi a helyszínen, booking info
+4. "See you in the markets."
+
+**Ne:** Általános "our team is here" nyitás, ha Babi a pódiumon volt.
+
+---
+
+### F6 — Bekezdésblokkok: 2-3 mondat egy blokkban
+Az AI néha 1 mondatos bekezdéseket generál ahol 2-3 mondatos blokk természetesebb lenne.
+
+**Szabály:**
+- Hook = 1 mondat, saját sor ✅
+- Closing = 1-2 mondat, saját sor ✅
+- Középső tartalom = 2-3 mondat blokkokban ✅
+- ❌ Ne: minden egyes mondathoz üres sor (broetry veszély)
+
+---
+
+### F7 — "and/or" compliance precizitás
+Domain-specifikus pontosság: ha egy piac vagy csoport leírásánál a lefedettség nem 100% átfedő, az "and/or" a helyes forma.
+
+- ❌ "Bulgarian and Hungarian gas markets" — ha nem mindenki mindkét piacon aktív
+- ✅ "Bulgarian and/or Hungarian gas markets" — pontos, compliance-kompatibilis
+
+---
+
+### F8 — "next week" / időreferenciák törlése
+Az AI draftoknál gyakran marad benne a "next week", "this month", "upcoming" referencia — ezeket Fanni általában törli, mert:
+- A poszt nem mindig pontosan aznap megy ki, amikor írták
+- Az időreferencia gyorsan elavul
+- A konkrét dátum (ha szükséges) a 📅 blokkban van
+
+---
+
+### F9 — @mentions: NE használj
+Az AI draftoknál @mention taggelést ír (pl. @Babett Pavlics, @EACH). A LinkedIn company page nem mindig tud más felhasználókat/szervezeteket megbízhatóan taggelni.
+
+- ❌ "alongside @Rafael Plata (@EACH)"
+- ✅ "alongside Rafael Plata (European Association of CCP Clearing Houses (EACH))"
+
+**Kivétel:** Ha a user manuálisan tud taggelni a LinkedIn felületen, a szöveg opcionálisan tartalmazhatja — de az AI nem generálja bele automatikusan.
+
+---
+
+*Kalibrálva: 2026-05-13 | Forrás: Style_Calibration_Analysis_2026-05.md | Következő review: 2026-08*
+
+---
+
+### F10 — Balancing Gas: terminológiai határvonalak (expert-validált)
+
+> Forrás: Vuk Márton szakmai korrektúra, 2026-05-13 | Alkalmazandó minden balancing gas edukációs poszt draftolásakor.
+
+**FGSZ vs. KELER CCP terminológiai határ:**
+- Az FGSZ **mennyiségeket** ("quantities") ad át — ezt írja az FGSZ Information Platform
+- A **pozíciót** ("position") KELER CCP számítja a kapott mennyiségekből
+- ❌ `"imbalance position on the FGSZ Information Platform"` — az FGSZ-en nem "position" van
+- ✅ `"imbalance quantities on the FGSZ Information Platform"`
+
+**T+N timing — mikor állapodik meg az imbalance:**
+- Az imbalance pozíció NEM a gas dayen állapodik meg, hanem a **következő munkanapon**
+- ❌ `"the market participant's imbalance position is established on the gas day"`
+- ✅ `"the market participant's imbalance position of the gas day is established on the next business day"`
+
+**"not bilaterally" framing — kerülendő:**
+- Az elszámolás ügyfél–KELER CCP alapon, egyenként történik → van ügyfélszintű elszámolás, csak ügyfél–ügyfél nettósítás nincs
+- ❌ `"the cash side is settled in a CCP framework, not bilaterally"` — félrevezető, azt sugallja, hogy nincs ügyfélszintű elszámolás
+- ✅ `"the cash side is settled in a CCP framework"` (a "not bilaterally" hagyandó el)
+
+**Igei pontosság intézményi leírásoknál:**
+- ❌ `"KELER CCP handles the financial settlement"` — "handles" túl általános
+- ✅ `"KELER CCP carries out the financial settlement"` — intézményi precizitás
+
+---
+
 ## AI SLOP IN LONG-FORM (Additional Patterns)
 
 Beyond feed post slop, articles have their own AI tells:
@@ -676,3 +947,4 @@ Beyond feed post slop, articles have their own AI tells:
 - Jump directly to next topic (no transition sentence needed)
 - Use headers to signal shift
 - Connect through data: "This 99% confidence level requires..."
+

@@ -1,7 +1,7 @@
-# KELER CCP Arculati Kézikönyv | Visual Identity Guide
+﻿# KELER CCP Arculati Kézikönyv | Visual Identity Guide
 
 > [!INFO] Státusz
-> Ez a dokumentum a `01_Stílusguide/arculat-css` mappában található CSS fájlok alapján készült, és **Obsidian-optimalizált** vizuális elemeket tartalmaz.
+> Ez a dokumentum a `01_Brand/arculat-css` mappában található CSS fájlok alapján készült, és **Obsidian-optimalizált** vizuális elemeket tartalmaz.
 > *Utolsó frissítés: 2024. január*
 
 ---
@@ -97,7 +97,7 @@ Ez egy példa a folyó szövegre (16px, Regular, #13294B). Jól olvasható, tisz
 
 ---
 
-## �️ Illusztrációs Stílus (Illustration Style)
+## 🖼️ Illusztrációs Stílus (Illustration Style)
 
 > [!TIP] Piacválasztó kártyák & PPT grafikák
 > A honlapon és prezentációkban használt vizuális stílus egységes megjelenést biztosít.
@@ -106,10 +106,11 @@ Ez egy példa a folyó szövegre (16px, Regular, #13294B). Jól olvasható, tisz
 
 | Tulajdonság | Leírás |
 |:---|:---|
-| **Típus** | Isometric 3D (izometrikus perspektíva) |
+| **Típus** | Flat isometric corporate illustration (izometrikus perspektíva, vektoros érzet) |
 | **Textúra** | Halftone pontminta (féltónus árnyékolás) |
-| **Geometria** | Kockák, piramisok, csövek, hálózatok, épületek |
-| **Vonalvastagság** | Vékony körvonalak, tiszta formák |
+| **Geometria** | Épületek, csövek, piacstruktúrák, rendszerelemek, konkrét tárgyalapú jelenetek |
+| **Kontúrrendszer** | Erős, tiszta fehér vagy navy szerkezeti vonalak |
+| **Kitöltési logika** | Tömör cyan vagy kék felületek, nem puszta outline-only rajz |
 
 ### Színvariációk
 
@@ -120,12 +121,20 @@ Ez egy példa a folyó szövegre (16px, Regular, #13294B). Jól olvasható, tisz
 
 ### Példák
 
+*Elsődleges etalon assetek:*
+
+* `01_Brand/Asset_Library/energiapiac.svg`
+* `01_Brand/Asset_Library/gázpiacok.svg`
+* `01_Brand/Asset_Library/tőkepiac.svg`
+
+*További példák:*
+
 *Lásd:* `04_Posztok/Vid_2025_in_numbers/graphics/`
 
-* `gaspipelinesystem.png` – Gázvezeték rendszer (Dark Mode)
-* `pénzügyi piac.png` – Pénzügyi szimbólumok (Light Mode)
-* `gastrading.png` – Gázkereskedelem (Dark Mode)
-* `securities.png` – Értékpapír kereskedés
+* `Gas_Pipeline_System_Asset_26-01-06.png` – Gázvezeték rendszer (Dark Mode)
+* `Financial_Market_Asset_26-01-06.png` – Pénzügyi szimbólumok (Light Mode)
+* `gasTrading_General_Asset_26-01-06.png` – Gázkereskedelem (Dark Mode)
+* `Securities_Trading_Asset_26-01-06.png` – Értékpapír kereskedés
 
 ### Tipográfia illusztrációkon
 
@@ -139,33 +148,36 @@ Ez egy példa a folyó szövegre (16px, Regular, #13294B). Jól olvasható, tisz
 > Az AI-val generált képeknél ezeket a szabályokat kövesd a KELER stílushoz.
 
 **✅ IGEN (használd):**
-* `Simple isometric line art`
-* `Thin outline strokes only`
-* `No fill, no glow, no gradients`
-* `Minimalist schematic style`
-* `Halftone dot shading`
-* `Blueprint aesthetic`
+* `Flat isometric corporate illustration`
+* `Dark mode hybrid KELER asset style`
+* `Strong white contour structure`
+* `Solid cyan filled shapes (#4EC3E0)`
+* `Halftone dot shading only`
+* `Concrete object-based scene`
+* `Story-first composition`
 * `Dark navy blue background (#13294B)`
-* `Cyan/teal outlines (#4EC3E0)`
 
 **❌ NEM (kerüld):**
 * `Glow effects`
 * `3D realistic rendering`
 * `Shadows, lighting effects`
 * `Gradients`
-* `Complex, detailed scenes`
+* `Thin-outline-only line art`
+* `No-fill prompt logic as default`
+* `Abstract cyber/network scene as default`
+* `Crowded, over-detailed scenes`
 * `Photorealistic style`
 * `Text, captions, typography`
 
 **Példa prompt (Dark Mode):**
 
 ```
-Simple isometric line art illustration. Dark navy blue background (#13294B). 
-Thin white and cyan (#4EC3E0) outline strokes only, no fill, no glow, no gradients. 
-Minimalist schematic style. [TÉMA LEÍRÁSA]. 
-Very clean, geometric, technical diagram aesthetic. 
-Halftone dot shading only. Flat 2D line drawing with isometric perspective. 
-Blueprint style. No shadows, no lighting effects.
+Create a square 1:1 isometric corporate illustration in the exact visual language of KELER CCP asset library.
+Use the style of energiapiac.svg, gázpiacok.svg and tőkepiac.svg as the primary visual reference.
+Dark navy blue background (#13294B). Strong clean white contour structure and solid cyan (#4EC3E0) filled shapes.
+Flat vector-like rendering, subtle halftone dot shading only, no glow, no gradients, no soft shading.
+Build a concrete object-based scene with one clear focal point and a readable visual story.
+No text, no logos, no photorealism, no 3D render look.
 ```
 
 ---
@@ -173,7 +185,7 @@ Blueprint style. No shadows, no lighting effects.
 ## 📊 PPT Prezentáció Sablon (PowerPoint Template)
 
 > [!INFO] Forrás
-> A `01_Stílusguide/arculat-css/sablon.ppt.pptx` fájlból kinyert stílusjellemzők.
+> A `01_Brand/arculat-css/sablon.ppt.pptx` fájlból kinyert stílusjellemzők.
 
 ### Színséma (KELER Theme)
 
@@ -209,16 +221,16 @@ A sablon 11 előre definiált elrendezést tartalmaz:
 
 ### Sablon fájl
 
-📁 **Elérési út:** `01_Stílusguide/arculat-css/sablon.ppt.pptx`
+📁 **Elérési út:** `01_Brand/arculat-css/sablon.ppt.pptx`
 
 ---
 
-## �🔗 Kapcsolódó dokumentumok (Crosslinks)
+## 🔗 Kapcsolódó dokumentumok (Crosslinks)
 
 * [[00_Home]] – Tudástár Kezdőlap
 * [[LinkedIn_style.md]] – Kommunikációs stílusguide
 * [[Honlap_style]] – Honlap specifikus stílusok
-* [[01_Arculat_es_Stilus/01_Stílusguide/arculat-css/Colors.css]] – Eredeti CSS színkódok
-* [[01_Arculat_es_Stilus/01_Stílusguide/arculat-css/Typography.css]] – Eredeti CSS tipográfia
+* [[arculat-css/Colors.css]] – Eredeti CSS színkódok
+* [[arculat-css/Typography.css]] – Eredeti CSS tipográfia
 
 # arculat #design #css #keler_brand #visual_identity #obsidian_ui

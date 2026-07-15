@@ -1,76 +1,90 @@
-# 🎨 Stílusguide
+# 00 Stílusguide
 
-A KELER CCP kommunikációs stílusainak és arculati elemeinek gyűjteménye.
+Ez a fájl a `01_Brand/` réteg operatív belépési pontja. A Fannihoz kapcsolódó importált írási szabályok kanonikus otthona nem itt van, hanem a `06_AI_Research_and_Skills/01_Stílusguide/` alatt.
 
----
+## Kötelező olvasási sorrend generatív írásnál
 
-## 📋 Mikor melyik fájlt használd?
+1. `01_Brand/00_Stilusguide.md`
+2. a feladathoz tartozó domain style fájl
+3. `06_AI_Research_and_Skills/01_Stílusguide/Fanni_Writing_Protocol.md`
+4. `06_AI_Research_and_Skills/01_Stílusguide/Fanni_Style_Profile.md` csak akkor, ha személyes, Fanni-hangú output kell
+5. generálás a kötelező pipeline szerint
+6. anti-slop check
 
-```mermaid
-flowchart TD
-    A[Mit készítesz?] --> B{Platform?}
-    B -->|LinkedIn| C{Személyes vagy céges?}
-    B -->|Weboldal| D[[Honlap_style.md]]
-    B -->|Mindkettő| E[[Honlap_vs_LinkedIn_comparison.md]]
-    
-    C -->|Céges @KELER CCP| F[[LinkedIn_style.md]]
-    C -->|Személyes profil| G{Kinek?}
-    
-    G -->|Fanni| H[[Fanni_personal_style.md]]
-    G -->|Vezetők/Sales| I[08_Automation_prompts/Regiszterek]
-    
-    A --> J{Vizuális elem?}
-    J -->|Igen| K[[Arculati_kezikonyv.md]]
-    
-    A --> L{Fordítás/terminológia?}
-    L -->|Igen| M[[CCP_Glossary_HU-EN.md]]
-    
-    A --> N{Szabályozási hivatkozás?}
-    N -->|Igen| O[[Regulatory_references.md]]
-```
+## Két réteg
 
----
+### Universal layer
 
-## 📁 Fájlok áttekintése
+A universal layer minden generatív szövegnél kötelező. Ide tartozik:
 
-### Kommunikációs stílusok
+- briefkényszer;
+- vázlatkényszer;
+- logic-before-voice sorrend;
+- anti-slop audit;
+- annak eldöntése, hogy a voice layernek egyáltalán van-e helye.
 
-| Fájl | Mikor használd? |
-|------|-----------------|
-| [[AI_Slop_Utmutato.md\|AI Slop Útmutató]] | Szöveg, kép és vizuális elemek generálásakor (Tiltólisták, anti-slop) |
-| [[LinkedIn_style.md\|LinkedIn Style]] | Céges LinkedIn posztok, cikkek |
-| [[Honlap_style.md\|Honlap Style]] | Weboldal szövegezés (magyar) |
-| [[Honlap_vs_LinkedIn_comparison.md\|Összehasonlítás]] | Ha mindkét platformra írsz |
-| [[Fanni_personal_style.md\|Fanni personal]] | Személyes stílusok (akadémiai, esszé, professzionális) |
-| [[Fanni_thinkingflow.md\|Fanni thinkingflow]] | Nyers, asszociatív, filozofikus gondolatmenet |
+Kanonikus forrása:
+- `06_AI_Research_and_Skills/01_Stílusguide/Fanni_Writing_Protocol.md`
 
-### Vizuális és arculati
+### Voice layer
 
-| Fájl | Mikor használd? |
-|------|-----------------|
-| [[Arculati_kezikonyv.md\|Arculati kézikönyv]] | Logók, színek, tipográfia |
-| [[arculat-css/\|CSS tokenek]] | Webes implementáció |
+A voice layer csak akkor töltődik be, ha a szövegnek ténylegesen Fanni által írtnak kell hangzania.
 
-### Referencia anyagok
+Kanonikus forrása:
+- `06_AI_Research_and_Skills/01_Stílusguide/Fanni_Style_Profile.md`
 
-| Fájl | Mikor használd? |
-|------|-----------------|
-| [[CCP_Glossary_HU-EN.md|Fogalomtár HU-EN]] | Fordítás, szakkifejezések |
-| [[Regulatory_references.md|Szabályozás]] | EMIR, REMIT, ACER hivatkozások |
-| [[Comms_strategy.md|Stratégia]] | Hosszú távú célok, KPI-ok |
+Intézményi default:
+- hivatalos KELER outputnál nem töltünk be automatikusan teljes Fanni-hangimitációt;
+- a domain style + universal layer az alap;
+- a voice layer csak explicit személyes szerzőség esetén kapcsolható be.
 
----
+## Adapter fájlok a `01_Brand/` rétegben
 
-## ⚡ Gyorsindítás
+- `01_Brand/Fanni_personal_style.md`: stabil belépési pont, de nem kanonikus szabályforrás
+- `01_Brand/LinkedIn_Honlap_Writing_Protocol.md`: KELER-specifikus adapter LinkedInhez és honlaphoz, nem a Fanni-logika kanonikus otthona
 
-| Feladat | Kezdd itt |
-|---------|-----------|
-| LinkedIn poszt írása | [[LinkedIn_style.md]] + [[../08_Automation_prompts/00_Automation_prompts_guide|Promptok]] |
-| Honlap szöveg | [[Honlap_style.md]] |
-| Prezentáció | [[Arculati_kezikonyv.md]] (színek, logók) |
-| Fordítás | [[../06_Fogalomtár/Master_Glossary_HU-EN.md]] |
-| Szabályozási hivatkozás | [[Regulatory_references.md]] |
+## Kötelező generatív pipeline
 
----
+Minden érintett generatív workflow ezt a sorrendet követi:
 
-**Kapcsolódó:** [[../00_Home\|🏠 Home]] | [[../08_Automation_prompts/00_Automation_prompts_guide\|🤖 Automation Prompts]]
+1. brief
+2. vázlat
+3. első logikai draft
+4. második hangolt draft
+5. anti-slop audit
+
+A brief minimum mezői:
+
+- `műfaj`
+- `regiszter`
+- `hossz`
+- `központi feszültség`
+- `konkrét anyag/példa`
+- `mi tilos ebben a szövegben`
+
+## Workflow-határok
+
+### Generatív workflow-k
+
+A jelenlegi kritikus készlet:
+
+- `/sajat-stilus`
+- `/linkedin-poszt`
+- `/linkedin-honlap-iras`
+- `/pr-valasz`
+- `/komment-valasz`
+- `/nagykovet`
+- `/adat-sztori`
+- `/email-valasz`
+
+Ezek nem ugorhatnak közvetlenül a „write the text now” fázisra.
+
+### Review és nem-generatív workflow-k
+
+A review-jellegű workflow-k alapértelmezetten diagnosztikai módon működnek, nem ghostwriting-first módban. Default viselkedés:
+
+- slop-diagnózis;
+- thought-motion check;
+- célzott rewrite csak kérésre vagy mintaként.
+
+Ez a boundary akkor is érvényes, ha egyes review workflow-k teljes refaktorja későbbi hullámra marad.

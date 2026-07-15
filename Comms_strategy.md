@@ -1,3 +1,13 @@
+---
+type: strategy
+status: active
+channel: linkedin
+language: en
+owner: fanni
+review_cycle: quarterly
+last_verified: 2026-04-27
+---
+
 KELER KSZF Communications Strategy
 
 Document Purpose: Master reference for all LinkedIn communications. This defines WHO we are, WHO we speak to, WHAT we say, and HOW we measure success.
@@ -5,9 +15,9 @@ Document Purpose: Master reference for all LinkedIn communications. This defines
 **Related Documents:**
 
 - [[LinkedIn_style.md]] – HOW to write posts (tone, structure, formatting)
-- [[Regulatory_references-md]] – HOW to cite regulations correctly
-- [[Fanni_personal_style]] – Personal style prompts (non-corporate)
-- [[CCP_Glossary_HU-EN]] – Terminology reference
+- [[Regulatory_references]] – HOW to cite regulations correctly
+- [[Fanni_personal_style]] – Adapter entrypoint for personal / non-corporate writing; canonical Fanni rules live under `06_AI_Research_and_Skills/01_Stílusguide/`
+- [[Master_Glossary_HU-EN]] – Terminology reference
 - [[Honlap_style]] – Website content style
 
 1. POSITIONING
@@ -49,9 +59,63 @@ Monthly breakdown (12 posts/month at 3 posts/week):
  • Industry News & Commentary: 15% → ~2 posts/monthACER/ESMA/ENTSOG updates, regulatory changes, market developments
  • Events & Speaking: 15% → ~2 posts/month (average)Conferences (E-world, ETCSEE), speaking engagements, EACH meetingsNote: This spikes during big conference months
  • Thought Leadership: 10% → ~1 post/monthStrategic perspectives, CEO Quarterly Market Letter (see below), forward-looking analysis
- • ESG/CSR & People: 5% → ~1 post/monthESG initiatives, CSR activities, Employee Advocacy Snippets (see `LinkedIn_style.md` → Shareable Snippets)
+ • ESG/CSR & People: 5% → ~1 post/month (see expanded PEOPLE CONTENT section below for guidelines)
+
+---
+
+## PEOPLE CONTENT (within ESG/CSR & People — 5% monthly)
+
+**What counts as People content:**
+- External series featuring KELER CCP colleagues (e.g., EACH Women in Clearing, industry panels)
+- Internal milestones: promotions, anniversaries, new appointments
+- Speaking engagements where a named KELER CCP expert is the focus (not the event)
+
+**What does NOT count as People content:**
+- Conference posts where staff appear but the event is the topic → use CONFERENCE POST STYLE
+- Employee advocacy snippets → separate format (see LinkedIn_style.md → Shareable Snippets)
+
+---
+
+### FORMAT DECISION: REPOST VS. STANDALONE
+
+| Situation | Format |
+|-----------|--------|
+| External org publishes primary content (EACH, industry body) | Repost with comment |
+| KELER CCP is the primary publisher (promotion, milestone) | Standalone post |
+| Speaking engagement — named expert, specific topic | Standalone post |
+
+**Repost comment:** 3-4 short paragraphs. Adds KELER CCP perspective, does not summarize.
+**Standalone:** Full post structure (Hook → Context → Specific point → Institutional anchor).
+
+---
+
+### CONTENT REQUIREMENTS (both formats)
+
+Every People post must include:
+- ✅ Concrete career data (years of experience, current role, institution)
+- ✅ At least one specific point from the content or their work — not generic praise
+- ✅ Institutional connection: what they do at KELER CCP, not just who they are
+- ⚠️ No inspiration language (see LinkedIn_style.md → People Content → DON'T list)
+- ⚠️ Alany Test before publishing: would the person be proud, not just relieved?
+
+---
+
+### SCHEDULING
+
+- People content does not have a fixed day — schedule based on external publication timing
+- For repost comments: publish within 48 hours of the external post going live
+- For standalone milestone posts: Tuesday or Wednesday (higher reach, aligns with Education Day rhythm)
+
+---
+
+### MEASUREMENT NOTE
+
+People posts typically outperform technical posts on engagement rate but underperform on reach to the primary audience (traders, compliance officers). Do not optimize People content for reach — optimize for quality of engagement (comments from relevant professionals, shares by the featured person).
+
+---
+
 5. PUBLISHING FREQUENCY
-Current mode: 3 posts/week (TEST PERIOD: 3 months)
+Current mode: 3 posts/week (2026 operating baseline)
 
 **Standard Weekly Rhythm:**
 
@@ -59,10 +123,10 @@ Current mode: 3 posts/week (TEST PERIOD: 3 months)
 - **THURSDAY: Market/Partner Day** 🤝 (Industry news, Partner reposts, Event updates)
 - **FRIDAY (Optional): Wrap-up/Culture** 📢 (Recaps, ESG, Company news)
 
-Test parameters:
- • Duration: March - May 2025 (or 3 consecutive months)
- • Baseline comparison: Previous 2 posts/week performance
- • Review point: End of month 3
+Operating review:
+ • Review cadence: Monthly KPI check in [[03_Strategia/Adatok/Metrics_Log.md]]
+ • Escalation trigger: If ER% drops below 2.5% for 2 consecutive months
+ • Capacity review: Quarter-end or before major conference months
 
 Normal vs Event mode:
 Normal months (10 months/year):
@@ -74,10 +138,10 @@ Big event months (2 months/year: E-world, ETCSEE):
  • Educational/announcement content reduced
 6. SUCCESS METRICS
 Quantitative:
- • Engagement rate: Current baseline ~10 likes/post → Target: 20-30 likes/post (+100-200%)
- • Reach: Current baseline 300-600 impressions → Target: 500-1000 impressions (+50-100%)
- • Follower growth: Current +100/year → Target: +150-200/year
- • Engagement rate %: Current ~1.3% → Target: 2.5-4%
+ • Engagement rate: Optimize for qualified engagement from traders, risk, and compliance audiences
+ • Reach: Benchmark flagship posts against the 500-1000 impressions range
+ • Follower growth: Maintain a positive monthly trend and quarter-on-quarter growth
+ • Engagement rate %: Keep a 2.5-4% floor; actual monthly values tracked in [[03_Strategia/Adatok/Metrics_Log.md]]
 Qualitative:
  • Anecdotal feedback: Track mentions from partners/clients (e.g., “saw it on LinkedIn”)
  • Conference conversations: “I follow your LinkedIn content”
@@ -183,7 +247,7 @@ For multi-post educational series on a single topic (e.g., Cascading, Settlement
 - ✅ Closing insight (not corp-speak) → Style Guide: CLOSING SENTENCES
 - ✅ 4-5 hashtags → Style Guide: HASHTAG LOGIC
 - ✅ AI Slop check before publishing → Style Guide: AI SLOP AVOIDANCE
-- ✅ Regulatory citations (if applicable) → `Regulatory_references-md.md`
+- ✅ Regulatory citations (if applicable) → [[Regulatory_references]]
 - ⚠️ CTA link (at least in wrap-up post)
 - ⚠️ Visual brief (diagram, quote card, or graphic)
 
@@ -261,3 +325,4 @@ This document should be referenced:
  • During quarterly reviews of LinkedIn performance
  • When explaining KELER KSZF's communications approach to internal stakeholders
 This is a living document. Update as strategy evolves.
+

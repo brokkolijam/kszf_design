@@ -178,6 +178,6 @@ Az érzelmesebb, közösségi tartalmak (pl. társadalmi felelősségvállalás)
 
 - [[LinkedIn_style.md]] – LinkedIn kommunikáció stílusa
 - [[Honlap_vs_LinkedIn_comparison]] – Honlap és LinkedIn stílus összehasonlítása
-- [[CCP_Glossary_HU-EN]] – Terminológia szótár
-- [[Regulatory_references-md]] – Jogszabályi hivatkozások
+- [[Master_Glossary_HU-EN]] – Terminológia szótár
+- [[Regulatory_references]] – Jogszabályi hivatkozások
 - [[00_INDEX|Fogalomtár INDEX]] – Fogalomtár navigáció
